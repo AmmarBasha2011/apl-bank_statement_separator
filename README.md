@@ -1,3 +1,5 @@
+Last updated: 2026-12-27
+
 # مكتبة bank_statement_separator للغة APL
 
 مكتبة bank_statement_separator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bank_statement_separator`.
